@@ -1,0 +1,12 @@
+# Preview site only. Pretty URLs so /brands serves brands.html, as on the live site.
+[build]
+  publish = "."
+  command = ""
+
+[build.processing.html]
+  pretty_urls = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
